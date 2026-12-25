@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{0837996c-d9ad-5838-8c39-780a5970fcda}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_name" select="1" icon="1" preview="1"><row name="result" id="ya_ocrresultid">
+      <cell name="ya_name" width="300" /><cell name="ya_pagecount" width="100" /><cell name="ya_linecount" width="100" /><cell name="ownerid" width="160" /><cell name="createdon" width="150" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_ocrresult">
+      <attribute name="ya_ocrresultid" /><attribute name="ya_name" /><attribute name="ya_pagecount" /><attribute name="ya_linecount" /><attribute name="ownerid" /><attribute name="createdon" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="createdon" descending="true" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="読み取り結果の一覧" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>

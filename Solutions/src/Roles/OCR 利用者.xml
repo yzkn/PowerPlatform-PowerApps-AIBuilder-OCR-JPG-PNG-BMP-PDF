@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{3509a020-821a-5562-a2ba-cdfe18014e64}" name="OCR 利用者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendToya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvAppendya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvAssignya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvCreateya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvDeleteya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvReadya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvShareya_ocrresult" level="Basic" />
+    <RolePrivilege name="prvWriteya_ocrresult" level="Basic" />
+  </RolePrivileges>
+</Role>
