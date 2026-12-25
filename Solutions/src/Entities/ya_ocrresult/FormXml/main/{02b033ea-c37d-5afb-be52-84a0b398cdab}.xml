@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{02b033ea-c37d-5afb-be52-84a0b398cdab}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{2de70efa-f9d0-5bea-89c3-a57ea7412f73}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{52017c44-df22-5ac8-a308-48cf4580216b}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{54cd039a-3e91-534f-98ad-c6bcede2f9c1}"><labels><label description="名前" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{780148e8-965e-5c47-9e5d-10c811f24adb}"><labels><label description="ページ数" languagecode="1041" /></labels><control id="ya_pagecount" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_pagecount" disabled="true" /></cell></row>
+<row><cell id="{6be24284-692b-524a-b43d-7fb0f63a82c4}"><labels><label description="行数" languagecode="1041" /></labels><control id="ya_linecount" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_linecount" disabled="true" /></cell></row>
+<row><cell id="{c603cbe2-0888-5313-a15d-2fc21a71758f}"><labels><label description="全文" languagecode="1041" /></labels><control id="ya_fulltext" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_fulltext" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
